@@ -68,4 +68,6 @@ dependencies {
 
 // DataStore Preferences (untuk simpan JWT Token)
     implementation("androidx.datastore:datastore-preferences:1.0.0")
+    // Extended Icons (untuk ikon search, delete, edit, logout)
+    implementation("androidx.compose.material:material-icons-extended:1.6.7")
 }
